@@ -2,6 +2,24 @@
 
 适用于 Apple Silicon 和 macOS 15 及以上。应用安装在 `~/Applications/FlowType.app`。登录后，菜单栏的白色波形图标和本地识别服务分别启动。菜单与设置直接读取磁盘，模型加载期间也可使用。
 
+## 让 AI Agent 安装 · Install with an agent
+
+把解压后的整个文件夹交给能在目标 Mac 上执行命令的 Agent，发给它下面这句话即可。拿到源码后无需 GitHub 账号。
+
+> 请先读根目录 [AGENTS.md](AGENTS.md)，在这台 Mac 上安装并验证现有 FlowType。已有安装先检查，保留原配置，复用项目脚本，无需重新开发。先用本地听写，需要我授权时再提示我。请分别说明已验证和待实测的部分。
+
+> Read [AGENTS.md](AGENTS.md) first. Install and verify the existing FlowType app on this Mac using the supplied scripts. Check for an existing installation, preserve settings, start with local dictation and tell me which permissions and tests still require me.
+
+手动首次安装需准备 [Xcode 命令行工具](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools/) 和 [uv](https://docs.astral.sh/uv/getting-started/installation/)。在项目根目录依次执行，每步成功后再继续。已安装时直接从最后一步检查。
+
+```bash
+bash Scripts/doctor.sh preflight
+bash Scripts/install.sh
+bash Scripts/doctor.sh verify
+```
+
+首次需联网下载依赖和约 2.3 GB 的模型。检查若显示 PASS 但返回 2，请完成下方授权并再次运行 verify。最后在空白文档中实测听写和插入。
+
 ## 首次使用
 
 1. 在「系统设置 → 隐私与安全性」中允许 FlowType 使用**麦克风**和**辅助功能**。如果列表里没有应用，可用加号选取 `~/Applications/FlowType.app`。如果波形菜单仍显示「允许输入监控」，再启用该权限。系统要求重新打开时，退出后从用户的「应用程序」目录启动 FlowType。
