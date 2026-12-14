@@ -1,0 +1,3 @@
+"NSMicrophoneUsageDescription" = "仅在开始听写后使用麦克风进行本地识别，录音结束或取消时释放。";
+"NSScreenCaptureUsageDescription" = "仅在支持的聊天软件中临时识别输入框上方的术语。截图不保存、不上传，可将 OCR 行数设为 0 关闭。";
+"NSAccessibilityUsageDescription" = "用于 Fn 或左 Option 快捷键、读取光标前文、粘贴及记录你对本次转写的修改。";

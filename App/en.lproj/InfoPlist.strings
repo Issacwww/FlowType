@@ -1,0 +1,3 @@
+"NSMicrophoneUsageDescription" = "FlowType uses the microphone for on-device dictation. It releases the microphone when you finish or cancel.";
+"NSScreenCaptureUsageDescription" = "With chat recognition enabled, FlowType reads terms above the text field in supported apps. Screenshots are never saved or uploaded. Set OCR lines to zero to disable.";
+"NSAccessibilityUsageDescription" = "FlowType uses Accessibility for Fn or Left Option shortcuts, text before the cursor, inserting dictation and learning from edits.";
